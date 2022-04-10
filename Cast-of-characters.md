@@ -34,6 +34,13 @@ Doctor Sal'pr'drita is a M.E.T.E.O.R. medic and is even quite often in charge of
 # Ashley Johnson
 ![Ashley Johnson](https://user-images.githubusercontent.com/11202073/134805394-9a3be218-b3b3-41b9-ba44-036ac1453ef1.png)
 
+* Full Name: Ashley Miranda Francesca Johnson
+* Call sign: AShley
+* Race: Human
+* Sex: Female
+* Profession: M.E.T.E.O.R. cadet, body guard
+
+Ashley Johnson just graduated at the M.E.T.E.O.R. academy suma cum laude, much to the chagrin of her former teachers as she really managed managed to all of them to turn their lives into Hell. She as a total disregard for rules and authority and basically does whatever she pleases. She has a great love for rock music and ancient violent movies and likes to quote many rock songs and movies whenever she thinks the situation is fit for that. Although you may never expect it, she does care a lot about the people she likes and is incredibly bright and resourceful and when the going gets though she does what she has to do. 
 
 
 
