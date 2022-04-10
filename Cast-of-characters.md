@@ -20,6 +20,19 @@ Klahré is a famous virologist and praised as one of the best in this field of s
 
 Yorno is Klahré's lab assistant and gadgeteer in his free time. He has a very insecure personality, but that doesn't keep him from having a strong opinion. He has a crush on Klahré (who so far keeps rejecting his attempts to win her for him).
 
+# Sal'pr'drita
+![Doctor Sal'pr'drita](https://user-images.githubusercontent.com/11202073/134805393-4e31c0e9-667e-4d59-8831-aa93d539d8e4.png)
+
+* Full name: Sal'pr'drita
+* Call sign: Sal
+* Race: Octopedian
+* Sex: None (when dealing with humans and other species who do have a gender, he prefers to be addressed as a male).
+* Profession: Medic
+
+Doctor Sal'pr'drita is a M.E.T.E.O.R. medic and is even quite often in charge of medical departments of several space stations. Only a few races in the universe have an anatomy which holds secrets for him. He swore many medical oaths among many species including the human oath of Hippocrates and takes these vows very seriously. He considers death the biggest enemy of all living beings.
+
+# Ashley Johnson
+![Ashley Johnson](https://user-images.githubusercontent.com/11202073/134805394-9a3be218-b3b3-41b9-ba44-036ac1453ef1.png)
 
 
 
