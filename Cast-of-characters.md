@@ -36,7 +36,7 @@ Doctor Sal'pr'drita is a M.E.T.E.O.R. medic and is even quite often in charge of
 ![Ashley Johnson](https://user-images.githubusercontent.com/11202073/134805394-9a3be218-b3b3-41b9-ba44-036ac1453ef1.png)
 
 * Full Name: Ashley Miranda Francesca Johnson
-* Call sign: AShley
+* Call sign: Ashley
 * Race: Human
 * Sex: Female
 * Profession: M.E.T.E.O.R. cadet, body guard
