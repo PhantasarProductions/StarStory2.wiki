@@ -2,7 +2,7 @@
 ## Gavida Klahré
 ![Gavida Klahré](https://user-images.githubusercontent.com/11202073/134805392-6985de40-15d0-46ef-a5e4-39895da50d0c.png)
 
-* Full Name: Gavinda Klahré Erida Pernalda
+* Full Name: Gavida Klahré Erida Pernalda
 * Call sign: Klahré
 * Race: Vertian
 * Sex: Female
