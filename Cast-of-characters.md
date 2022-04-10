@@ -12,6 +12,16 @@ Klahré is a famous virologist and praised as one of the best in this field of s
 # Berindo Yorno
 ![Berindo Yorno](https://user-images.githubusercontent.com/11202073/136709001-9f192d87-388a-4e13-b9c3-fdc1bac8ff63.png)
 
+* Full Name: Berindo Yorno Danid Varstori
+* Call Sign: Yorno
+* Race: Verian
+* Sex: Male
+* Profession: Klahré's assistant. Scientist in training
+
+Yorno is Klahré's lab assistant and gadgeteer in his free time. He has a very insecure personality, but that doesn't keep him from having a strong opinion. He has a crush on Klahré (who so far keeps rejecting his attempts to win her for him).
+
+
+
 
 
 
