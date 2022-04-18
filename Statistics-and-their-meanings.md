@@ -1,5 +1,7 @@
 The game has, like all RPGs some neat statistics, but what do they do?
 
+## Base statistics
+
 * **Power**: Increases the power of the physical based attacks you perform
 * **Endurance**: Decrease the damage you incur by physical based attacks from the enemy
 * **Will**: Increases power of energy based attacks or attacks based on will or spiritual power.
