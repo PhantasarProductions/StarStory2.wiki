@@ -87,3 +87,11 @@ The game DOES work with instant random encounters (unfortunately) but there's a 
 - The number next to this meter shows how many encounters are in this room. When it hits 0, you won't be bothered by enemies anymore in this room. Please note though, if you leave the dungeon and come back this will reset and this number is also NOT taken up in savegame files.
 - Based on the level of the LOWEST LEVEL character at the time compared to the secret map-level stat, you may be able to turn encounters off completely by clicking this meter. Of course, your chosen difficulty setting also plays a role here, and you must have completed a dungeon at least once.
 
+
+# Item and money drops
+
+At random items or money can be dropped when killing an enemy. Items will be added to the first suitable slot the system can find. Money will just be added to your cash flow.
+
+The items that can or will drop depends on the enemy's level. The higher level an enemy is, the more likely you may get really cool items from them.
+
+The chance money drops at all, is bound to the enemy's level. The amount of money (aurinas are used as the game's currency) is NOT based on that. That is based on a secret rate statistic which can increase based on how much aurinas you've spend so far on anything you can do requiring money. How much you need to spend in order for the rate to increase is based on the chosen difficulty setting.
