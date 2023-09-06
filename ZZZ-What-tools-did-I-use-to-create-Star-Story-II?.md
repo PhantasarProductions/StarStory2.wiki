@@ -1,7 +1,8 @@
 Just some nice background information. Let's first get to the 3rd party tools:
 
 - Microsoft Visual Studio 
-  - For compiling the Apollo Engine, and compiling some tools I needed and created to work on the game
+  - Editing the code for the Apollo Engine, and some tools I needed and created to work on the game
+  - And for compiling the Apollo Engine, and compiling some tools I needed and created to work on the game
 - jEdit
   - For editing the Neil scripts. jEdit was the easiest to set a syntax highlighter up for.
 - GIMP
